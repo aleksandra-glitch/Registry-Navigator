@@ -1188,4 +1188,4 @@ window.REGISTRY_DATA = [
     "Notes": "Used to verify corporate registration and current company information in Newfoundland and Labrador"
   }
 ];
-window.REGISTRY_DATA_UPDATED_AT = "2026-12-03 18:00 UTC";
+window.REGISTRY_DATA_UPDATED_AT = "2026-12-04 09:36 UTC";
