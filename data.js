@@ -154,6 +154,17 @@ window.REGISTRY_DATA = [
     "Notes": "Used to identify whether the company or related entities are linked to sanctioned subjects"
   },
   {
+    "Country": "Latvijas Republikas",
+    "Area of check": "",
+    "Source type": "Sanctions-related list",
+    "Register / Portal": "",
+    "Authority": "",
+    "What to verify": "",
+    "Search by": "",
+    "Link": "https://sankcijas.fid.gov.lv/lv/meklet-sankciju-sarakstos",
+    "Notes": ""
+  },
+  {
     "Country": "Lithuania",
     "Area of check": "Regulatory adverse media / financial crime check",
     "Source type": "Regulatory press releases",
@@ -1186,6 +1197,72 @@ window.REGISTRY_DATA = [
     "Search by": "Corporation number, company name",
     "Link": "https://cado.eservices.gov.nl.ca/Company/CompanyMain.aspx",
     "Notes": "Used to verify corporate registration and current company information in Newfoundland and Labrador"
+  },
+  {
+    "Country": "Kyrgyz Republic",
+    "Area of check": "Corporate verification",
+    "Source type": "Public register",
+    "Register / Portal": "Ministry of Justice",
+    "Authority": "State Register of Legal Entities",
+    "What to verify": "Регистрация, статус, ИНН, адрес, руководитель, учредители, вид деятельности, иностранное участие",
+    "Search by": "Corporation number, company name",
+    "Link": "https://online.minjust.gov.kg/user/search",
+    "Notes": "Used to verify corporate registration and current company information in Newfoundland and Labrador"
+  },
+  {
+    "Country": "Kyrgyz Republic",
+    "Area of check": "Payment System Operator verification",
+    "Source type": "Public register",
+    "Register / Portal": "",
+    "Authority": "National Bank of the Kyrgyz Republic (NBKR)",
+    "What to verify": "Номер лицензии, дата выдачи, адрес, руководитель",
+    "Search by": "",
+    "Link": "https://nbkr.kg/index1.jsp?item=2785&lang=RUS",
+    "Notes": ""
+  },
+  {
+    "Country": "Kyrgyz Republic",
+    "Area of check": "Regulatory adverse media",
+    "Source type": "",
+    "Register / Portal": "",
+    "Authority": "",
+    "What to verify": "Публикации регулятора, отзывы лицензий, меры воздействия",
+    "Search by": "",
+    "Link": "https://nbkr.kg/index1.jsp?item=2685&lang=RUS",
+    "Notes": ""
+  },
+  {
+    "Country": "",
+    "Area of check": "Реестр юридических лиц, филиалов (представительств)",
+    "Source type": "",
+    "Register / Portal": "",
+    "Authority": "",
+    "What to verify": "",
+    "Search by": "",
+    "Link": "https://record.minjust.gov.kg/",
+    "Notes": ""
+  },
+  {
+    "Country": "",
+    "Area of check": "Проверка контрагентов в Кыргызстане",
+    "Source type": "",
+    "Register / Portal": "",
+    "Authority": "",
+    "What to verify": "",
+    "Search by": "",
+    "Link": "https://www.osoo.kg/",
+    "Notes": ""
+  },
+  {
+    "Country": "",
+    "Area of check": "Kyrgyz National List",
+    "Source type": "",
+    "Register / Portal": "",
+    "Authority": "",
+    "What to verify": "",
+    "Search by": "",
+    "Link": "https://www.opensanctions.org/datasets/kg_fiu_national/",
+    "Notes": ""
   }
 ];
-window.REGISTRY_DATA_UPDATED_AT = "2026-12-16 03:45 UTC";
+window.REGISTRY_DATA_UPDATED_AT = "2026-12-16 14:56 UTC";
