@@ -1265,4 +1265,4 @@ window.REGISTRY_DATA = [
     "Notes": ""
   }
 ];
-window.REGISTRY_DATA_UPDATED_AT = "2027-01-01 03:18 UTC";
+window.REGISTRY_DATA_UPDATED_AT = "2027-01-01 11:31 UTC";
